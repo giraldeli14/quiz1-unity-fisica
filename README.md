@@ -17,7 +17,7 @@ Kenney Platformer Pack (kenney.nl) — assets gratuitos.
 
 | Ação | Tecla |
 |------|-------|
-| Mover | A / D ou setas ← → |
+| Mover | A / D |
 | Pular | Espaço |
 
 ## Como rodar
